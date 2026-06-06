@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"taskify-flutter","appId":"1:166160585849:android:1d6804ed35d2132c2e30a8","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"taskify-flutter","configurations":{"android":"1:166160585849:android:1d6804ed35d2132c2e30a8","ios":"1:166160585849:ios:e9deca37055f63d82e30a8"}}}}}}
